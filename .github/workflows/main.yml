@@ -1,0 +1,12 @@
+name: varible
+on: push
+
+env:
+  name: laith
+
+jobs:
+  varible:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run Hello
+        run: echo Hello $name

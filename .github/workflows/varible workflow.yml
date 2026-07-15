@@ -10,10 +10,11 @@ jobs:
     steps:
       - name: Run Hello
         run: echo Hello $name
-        
-      - run:
-          echo $HOME
-          echo $GITHUB_WORKFLOW
-          echo $GITHUB_ACTOR
-          echo $GITHUB_EVENT_NAME
-  
+
+      - name: run defalut varible
+        run:
+            echo $HOME
+            echo $GITHUB_WORKFLOW
+            echo $GITHUB_ACTOR
+            echo $GITHUB_EVENT_NAME
+    
